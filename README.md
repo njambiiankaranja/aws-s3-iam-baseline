@@ -90,6 +90,7 @@ terraform destroy
 ```
 
 `force_destroy` is set on the bucket so it can be deleted with test objects inside. That suits a lab and should not be copied to a bucket that holds real data.
+After the tests, the project was destroyed with `terraform destroy`. Afterwards `terraform state list` was empty, no bucket named `aws-s3-iam-baseline-...` remained, and no IAM roles with the `aws-s3-iam-baseline` prefix remained.
 
 ## Run the tests
 
